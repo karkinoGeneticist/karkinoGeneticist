@@ -4,7 +4,7 @@
 
 </p>
 <p align="center">
- ARO / ACE , AGENDER . INT AND C+H ALWAYS .
+ ARO / ACE , AGENDER THEY / ANY . INT AND C+H ALWAYS . 
 </p>
 
 <p align="center"> 
