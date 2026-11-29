@@ -1,6 +1,6 @@
 <p align="center">
-  <img width="160" height="10" alt="tumblr_1df8f743ce99436d72be1800f7139d51_82954d4a_250" src="https://github.com/user-attachments/assets/517ccd6d-126f-4316-9c93-9cb128ec9338"/>
-  <img width="160" height="10" alt="tumblr_1df8f743ce99436d72be1800f7139d51_82954d4a_250" src="https://github.com/user-attachments/assets/517ccd6d-126f-4316-9c93-9cb128ec9338"/>
+  <img width="130" height="10" alt="tumblr_1df8f743ce99436d72be1800f7139d51_82954d4a_250" src="https://github.com/user-attachments/assets/517ccd6d-126f-4316-9c93-9cb128ec9338"/>
+  <img width="130" height="10" alt="tumblr_1df8f743ce99436d72be1800f7139d51_82954d4a_250" src="https://github.com/user-attachments/assets/517ccd6d-126f-4316-9c93-9cb128ec9338"/>
 
 </p>
 <p align="center">
