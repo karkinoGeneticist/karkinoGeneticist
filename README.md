@@ -1,4 +1,6 @@
-wip
+<p align="center">
+  <img src="(https://lh3.google.com/u/0/d/1I2cvGAIalsqCZ77TIPKhdAeBCsABm1Eg=w1104-h875-iv1?auditContext=forDisplay)">
+</p>
 
 <!--
 **karkinoGeneticist/karkinoGeneticist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
