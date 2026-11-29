@@ -6,6 +6,10 @@
 <p align="center">
  ARO / ACE , AGENDER . INT AND C+H ALWAYS
 </p>
+
+<p align="center"> 
+  PROFILE WIP
+  </p>
 <!--
 **karkinoGeneticist/karkinoGeneticist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
