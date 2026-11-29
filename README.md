@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://drive.google.com/file/d/1I2cvGAIalsqCZ77TIPKhdAeBCsABm1Eg/view?usp=sharing"width="400">
+  <img width="400" height="200" alt="city–red" src="https://drive.google.com/file/d/1I2cvGAIalsqCZ77TIPKhdAeBCsABm1Eg/view?usp=sharing" />
 </p>
 
 <!--
