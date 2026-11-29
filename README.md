@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="(https://lh3.google.com/u/0/d/1I2cvGAIalsqCZ77TIPKhdAeBCsABm1Eg=w1104-h875-iv1?auditContext=forDisplay)">
+  <img src="https://file.garden/avh45kYLLyxxVSsO/red%20city%20thing">
 </p>
 
 <!--
